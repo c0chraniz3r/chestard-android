@@ -1,0 +1,8 @@
+<?xml version="1.0" ?>
+<resources>
+    <color name="night">#080E23</color>
+    <style name="Arcade" parent="android:style/Theme.Material.NoActionBar">
+        <item name="android:windowBackground">@drawable/splash</item>
+        <item name="android:colorAccent">#FFDB41</item>
+    </style>
+</resources>
